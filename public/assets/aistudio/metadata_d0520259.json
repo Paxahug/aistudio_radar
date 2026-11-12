@@ -1,0 +1,6 @@
+{
+  "name": "Affiliate Intelligence Hub - Phase 1",
+  "description": "Nền tảng nghiên cứu ngách và sản phẩm Affiliate thông minh tại thị trường Việt Nam (Shopee, TikTok Shop, Lazada, Accesstrade) tích hợp AI Gemini, xác minh bằng chứng, tính điểm cơ hội và chi phí.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

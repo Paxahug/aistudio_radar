@@ -1,0 +1,694 @@
+{
+  "niches": [
+    {
+      "id": "niche-01-ergonomic",
+      "name": "home_office_ergonomic",
+      "vietnamese_title": "Nội Thất & Thiết Bị Công Thái Học Home Office",
+      "category": "Nội thất & Làm việc",
+      "market": "VN",
+      "status": "approved",
+      "opportunity_score": 87.5,
+      "confidence_score": 91,
+      "demand_score": 88,
+      "growth_score": 92,
+      "affiliate_potential_score": 86,
+      "competition_score": 80,
+      "content_feasibility_score": 90,
+      "primary_keywords": [
+        "ghế công thái học",
+        "bàn nâng hạ thông minh",
+        "tay đỡ màn hình arm",
+        "kê chân công thái học"
+      ],
+      "target_audiences": [
+        "Lập trình viên / Dân IT",
+        "Kế toán & Dân văn phòng ngồi >8h/ngày",
+        "Freelancer & Content Creator"
+      ],
+      "top_platforms": [
+        "TikTok Shop",
+        "Shopee",
+        "Lazada"
+      ],
+      "notes": "Nhu cầu làm việc linh hoạt và bảo vệ sức khỏe cột sống tăng cao sau làn sóng WFH. AOV cao (2.000.000 - 5.000.000 VNĐ), biên độ hoa hồng 8% - 12% mang lại thu nhập affiliate tuyệt vời trên mỗi chuyển đổi.",
+      "is_demo": 1,
+      "created_at": "2026-11-12T11:56:48.311Z",
+      "updated_at": "2026-11-12T11:56:48.311Z"
+    },
+    {
+      "id": "niche-02-vegan-beauty",
+      "name": "vegan_skincare_vietnam",
+      "vietnamese_title": "Mỹ Phẩm Thuần Chay & Chăm Sóc Da Bản Địa",
+      "category": "Sắc đẹp & Skincare",
+      "market": "VN",
+      "status": "discovered",
+      "opportunity_score": 82,
+      "confidence_score": 86.5,
+      "demand_score": 85,
+      "growth_score": 88,
+      "affiliate_potential_score": 84,
+      "competition_score": 70,
+      "content_feasibility_score": 85,
+      "primary_keywords": [
+        "mỹ phẩm thuần chay cocoon",
+        "tẩy da chết cà phê đắk lắk",
+        "toner hoa cúc việt nam",
+        "kem chống nắng thuần chay"
+      ],
+      "target_audiences": [
+        "Gen Z & Millennials quan tâm lối sống xanh",
+        "Dân văn phòng da nhạy cảm",
+        "Người tiêu dùng chuộng nông sản Việt"
+      ],
+      "top_platforms": [
+        "TikTok Shop",
+        "Shopee",
+        "Accesstrade"
+      ],
+      "notes": "Thương hiệu bản địa Việt Nam (như Cocoon, Cỏ Mềm) nhận được sự ủng hộ mạnh mẽ. Tỷ lệ mua lại (repurchase rate) cao, hoa hồng lên đến 12-15%.",
+      "is_demo": 1,
+      "created_at": "2026-11-12T11:56:48.311Z",
+      "updated_at": "2026-11-12T11:56:48.311Z"
+    },
+    {
+      "id": "niche-03-smart-kitchen",
+      "name": "smart_compact_kitchen",
+      "vietnamese_title": "Thiết Bị Nhà Bếp Thông Minh Tiện Gọn",
+      "category": "Gia dụng & Đời sống",
+      "market": "VN",
+      "status": "discovered",
+      "opportunity_score": 79,
+      "confidence_score": 83,
+      "demand_score": 82,
+      "growth_score": 80,
+      "affiliate_potential_score": 78,
+      "competition_score": 74,
+      "content_feasibility_score": 82,
+      "primary_keywords": [
+        "máy làm sữa hạt mini",
+        "nồi cơm điện tử cao tần",
+        "máy ép chậm mini cầm tay",
+        "hộp hâm cơm văn phòng"
+      ],
+      "target_audiences": [
+        "Mẹ bỉm sữa hiện đại",
+        "Người độc thân sống căn hộ mini",
+        "Dân văn phòng thích mang cơm trưa"
+      ],
+      "top_platforms": [
+        "Shopee",
+        "TikTok Shop",
+        "Lazada"
+      ],
+      "notes": "Thiết bị mini tiện gọn phù hợp lối sống thành thị. Dễ dàng sáng tạo nội dung dạng recipe / meal prep ngắn 30-45 giây.",
+      "is_demo": 1,
+      "created_at": "2026-11-12T11:56:48.311Z",
+      "updated_at": "2026-11-12T11:56:48.311Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-01-sihoo-m57",
+      "niche_id": "niche-01-ergonomic",
+      "name": "Ghế Công Thái Học Sihoo M57 Chống Đau Lưng Lưới Vân Rồng",
+      "brand": "Sihoo Official",
+      "category": "Nội thất văn phòng",
+      "thumbnail_url": "https://images.unsplash.com/photo-1580481077195-c3a821a58875?w=500&auto=format&fit=crop&q=80",
+      "direct_url": "https://shopee.vn/sihoo-m57-ergonomic-chair",
+      "status": "approved",
+      "price_min_vnd": 3890000,
+      "price_max_vnd": 4250000,
+      "assumed_commission_rate": 8,
+      "confirmed_commission_rate": 8.5,
+      "is_commission_confirmed": true,
+      "eligibility_status": "eligible",
+      "sales_volume_estimate": "12.400+ đơn / quý",
+      "rating": 4.85,
+      "review_count": 3420,
+      "platforms": [
+        "Shopee Mall",
+        "TikTok Shop"
+      ],
+      "opportunity_score": 89,
+      "confidence_score": 93,
+      "is_demo": 1,
+      "created_at": "2026-11-12T11:56:48.311Z",
+      "updated_at": "2026-11-12T11:56:48.311Z"
+    },
+    {
+      "id": "prod-02-desk-lift-2motor",
+      "niche_id": "niche-01-ergonomic",
+      "name": "Khung Bàn Nâng Hạ Tự Động 2 Động Cơ Thông Minh E-Desk Pro",
+      "brand": "E-Desk Studio",
+      "category": "Bàn làm việc thông minh",
+      "thumbnail_url": "https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?w=500&auto=format&fit=crop&q=80",
+      "direct_url": "https://shopee.vn/edesk-standing-desk-dual-motor",
+      "status": "verified",
+      "price_min_vnd": 5490000,
+      "price_max_vnd": 6800000,
+      "assumed_commission_rate": 9,
+      "confirmed_commission_rate": 10,
+      "is_commission_confirmed": true,
+      "eligibility_status": "eligible",
+      "sales_volume_estimate": "3.800+ đơn / quý",
+      "rating": 4.9,
+      "review_count": 890,
+      "platforms": [
+        "Shopee Mall",
+        "Lazada LazMall"
+      ],
+      "opportunity_score": 86.5,
+      "confidence_score": 90,
+      "is_demo": 1,
+      "created_at": "2026-11-12T11:56:48.311Z",
+      "updated_at": "2026-11-12T11:56:48.311Z"
+    },
+    {
+      "id": "prod-03-cocoon-coffee-scrub",
+      "niche_id": "niche-02-vegan-beauty",
+      "name": "Tẩy Tế Bào Chết Cơ Thể Cà Phê Đắk Lắk Cocoon 200ml",
+      "brand": "Cocoon Original Vietnam",
+      "category": "Chăm sóc cơ thể",
+      "thumbnail_url": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&auto=format&fit=crop&q=80",
+      "direct_url": "https://shopee.vn/cocoon-tay-da-chet-dak-lak",
+      "status": "approved",
+      "price_min_vnd": 115000,
+      "price_max_vnd": 135000,
+      "assumed_commission_rate": 10,
+      "confirmed_commission_rate": 12,
+      "is_commission_confirmed": true,
+      "eligibility_status": "eligible",
+      "sales_volume_estimate": "85.000+ đơn / tháng",
+      "rating": 4.95,
+      "review_count": 24500,
+      "platforms": [
+        "Shopee Mall",
+        "TikTok Shop",
+        "Lazada"
+      ],
+      "opportunity_score": 88,
+      "confidence_score": 94,
+      "is_demo": 1,
+      "created_at": "2026-11-12T11:56:48.311Z",
+      "updated_at": "2026-11-12T11:56:48.311Z"
+    }
+  ],
+  "evidence_sources": [
+    {
+      "id": "src-01-shopee-vietnam",
+      "title": "Báo cáo Xu hướng Tiêu dùng Nội thất Công thái học Shopee VN 2025-2026",
+      "source_type": "report",
+      "url": "https://shopee.vn/trends/home-office-ergonomic-2026",
+      "publisher": "Shopee Brand Analytics & E-commerce Hub",
+      "reliability_rating": "A",
+      "snapshot_excerpt": "Ngành hàng bàn ghế công thái học ghi nhận tăng trưởng GMV 48% YoY; lượt tìm kiếm từ khóa \"ghế công thái học dưới 5 triệu\" tăng 112%. Tỷ lệ hoa hồng trung bình của Shopee Mall duy trì ở mức 8.5% - 12%.",
+      "created_at": "2026-11-12T11:56:48.311Z"
+    },
+    {
+      "id": "src-02-tiktok-creative",
+      "title": "TikTok Shop Creative Center - Top Trending Home Living Vietnam",
+      "source_type": "marketplace_listing",
+      "url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/pc/vi",
+      "publisher": "TikTok Shop Partner Insights",
+      "reliability_rating": "A",
+      "snapshot_excerpt": "Hashtag #goclamviec và #setupdecor đạt hơn 2.4 tỷ lượt xem. Các video review bàn nâng hạ và ghế lưới Sihoo có tỷ lệ chuyển đổi (CVR) qua Affiliate Showcase đạt 2.8% - 3.4%.",
+      "created_at": "2026-11-12T11:56:48.311Z"
+    },
+    {
+      "id": "src-03-accesstrade-cosmetics",
+      "title": "Accesstrade Vietnam Top Publisher Campaign: Mỹ Phẩm Thuần Chay Cocoon",
+      "source_type": "marketplace_listing",
+      "url": "https://pub.accesstrade.vn/campaigns/cocoon-vietnam",
+      "publisher": "Accesstrade Vietnam",
+      "reliability_rating": "B",
+      "snapshot_excerpt": "Chiến dịch Cocoon Vietnam ghi nhận hoa hồng publisher xác nhận 11% - 15% cho khách hàng mới, tỷ lệ duyệt đơn (approval rate) 94.2%.",
+      "created_at": "2026-11-12T11:56:48.311Z"
+    },
+    {
+      "id": "src-04-lazada-airfryer",
+      "title": "Thống kê Ngành Hàng Thiết Bị Bếp Thông Minh & Nồi Chiên Không Dầu Lazada",
+      "source_type": "marketplace_listing",
+      "url": "https://lazada.vn/seller-center/market-insights/kitchen-appliances",
+      "publisher": "Lazada LazMall Category Management",
+      "reliability_rating": "B",
+      "snapshot_excerpt": "Nồi chiên không dầu dung tích lớn và máy làm sữa hạt mini có nhu cầu ổn định, giá trị đơn hàng trung bình (AOV) 1.250.000 VNĐ, hoa hồng affiliate 7.0%.",
+      "created_at": "2026-11-12T11:56:48.311Z"
+    }
+  ],
+  "evidence_claims": [
+    {
+      "id": "claim-01",
+      "source_id": "src-01-shopee-vietnam",
+      "entity_type": "product",
+      "entity_id": "prod-01-sihoo-m57",
+      "claim_type": "commission",
+      "statement": "Hoa hồng Affiliate thực nhận cho gian hàng Sihoo Official tại Shopee Mall là 8.5% cho đơn hàng phát sinh từ Creator Showcase.",
+      "claim_value": "8.5%",
+      "confidence": "HIGH",
+      "verification_status": "verified",
+      "verified_by": "Shopee Affiliate Portal Match",
+      "verified_at": "2026-11-12T11:56:48.311Z",
+      "created_at": "2026-11-12T11:56:48.311Z"
+    },
+    {
+      "id": "claim-02",
+      "source_id": "src-01-shopee-vietnam",
+      "entity_type": "product",
+      "entity_id": "prod-01-sihoo-m57",
+      "claim_type": "price",
+      "statement": "Mức giá niêm yết trung bình dao động từ 3.890.000 VNĐ đến 4.250.000 VNĐ tùy phiên bản có hoặc không có gác chân.",
+      "claim_value": "3.890.000 - 4.250.000 VNĐ",
+      "confidence": "HIGH",
+      "verification_status": "verified",
+      "verified_by": "Hệ thống đối soát Shopee Mall",
+      "verified_at": "2026-11-12T11:56:48.311Z",
+      "created_at": "2026-11-12T11:56:48.311Z"
+    },
+    {
+      "id": "claim-03",
+      "source_id": "src-02-tiktok-creative",
+      "entity_type": "niche",
+      "entity_id": "niche-01-ergonomic",
+      "claim_type": "growth_trend",
+      "statement": "Hashtags #goclamviec và #setupdecor ghi nhận hơn 2.4 tỷ lượt xem với tốc độ tăng trưởng 38% hàng quý.",
+      "claim_value": "+38% QoQ, 2.4B views",
+      "confidence": "HIGH",
+      "verification_status": "verified",
+      "verified_by": "TikTok Creative Center Analytics",
+      "verified_at": "2026-11-12T11:56:48.311Z",
+      "created_at": "2026-11-12T11:56:48.311Z"
+    },
+    {
+      "id": "claim-04",
+      "source_id": "src-03-accesstrade-cosmetics",
+      "entity_type": "product",
+      "entity_id": "prod-03-cocoon-coffee-scrub",
+      "claim_type": "commission",
+      "statement": "Cocoon áp dụng hoa hồng 12% cho publisher tạo chuyển đổi đơn hàng mỹ phẩm thuần chay trên nền tảng Accesstrade.",
+      "claim_value": "12.0%",
+      "confidence": "HIGH",
+      "verification_status": "verified",
+      "verified_by": "Accesstrade Partner Feed",
+      "verified_at": "2026-11-12T11:56:48.311Z",
+      "created_at": "2026-11-12T11:56:48.311Z"
+    }
+  ],
+  "research_runs": [
+    {
+      "id": "run-init-demo-01",
+      "run_type": "niche_discovery",
+      "query_keyword": "bàn ghế công thái học",
+      "status": "completed",
+      "progress_percent": 100,
+      "status_log": [
+        "[2026-11-12T11:56:48.311Z] Khởi tạo tác vụ nghiên cứu ngách: bàn ghế công thái học",
+        "[2026-11-12T11:56:48.311Z] Thu thập dữ liệu từ Shopee Analytics & TikTok Creative Center",
+        "[2026-11-12T11:56:48.311Z] Gemini 3.8 Flash trích xuất 5 tiêu chí cơ hội thị trường",
+        "[2026-11-12T11:56:48.311Z] Hoàn tất tính điểm cơ hội (87.5/100) và độ tin cậy bằng chứng (91.0%)"
+      ],
+      "model_used": "gemini-3.8-flash",
+      "tokens_input": 1840,
+      "tokens_output": 620,
+      "estimated_cost_usd": 0.00043,
+      "execution_ms": 3120,
+      "result_entity_id": "niche-01-ergonomic",
+      "created_at": "2026-11-12T11:56:48.311Z",
+      "updated_at": "2026-11-12T11:56:48.311Z"
+    }
+  ],
+  "approval_events": [
+    {
+      "id": "appr-01",
+      "entity_type": "niche",
+      "entity_id": "niche-01-ergonomic",
+      "action": "approved",
+      "reviewer": "Solo Business Owner (Admin)",
+      "comment": "Ngách có nhu cầu tìm kiếm cao, biên độ giá tốt và hoa hồng xác thực trên 8%. Đã cho phép chuyển sang giai đoạn tìm kiếm sản phẩm chủ lực.",
+      "previous_status": "discovered",
+      "next_status": "approved",
+      "created_at": "2026-11-12T11:56:48.311Z"
+    },
+    {
+      "id": "appr-02",
+      "entity_type": "product",
+      "entity_id": "prod-01-sihoo-m57",
+      "action": "approved",
+      "reviewer": "Solo Business Owner (Admin)",
+      "comment": "Sản phẩm có hơn 3.400 đánh giá 4.85 sao, nhãn hàng uy tín, hoa hồng 8.5% đã đối soát với Shopee Mall. Sẵn sàng tạo kịch bản bàn giao nội dung.",
+      "previous_status": "verified",
+      "next_status": "approved",
+      "created_at": "2026-11-12T11:56:48.311Z"
+    }
+  ],
+  "content_jobs": [
+    {
+      "id": "cjob-01-sihoo-demo",
+      "product_id": "prod-01-sihoo-m57",
+      "niche_id": "niche-01-ergonomic",
+      "title": "Video TikTok 45s: 3 Sai Lầm Tư Thế Ngồi Làm Việc Khiến Đau Lưng & Trải Nghiệm Sihoo M57",
+      "status": "ready_for_handoff",
+      "approved_claims": [
+        "Hoa hồng 8.5% xác thực Shopee Mall",
+        "Chất liệu lưới vân rồng chống bí bách mùa hè",
+        "Độ ngả lưng 126 độ khóa 3 vị trí"
+      ],
+      "evidence_refs": [
+        "src-01-shopee-vietnam",
+        "src-02-tiktok-creative"
+      ],
+      "target_platform": "tiktok",
+      "audience": "Dân IT, kế toán, văn phòng ngồi máy tính trên 8 tiếng mỗi ngày",
+      "content_brief": "Mở đầu bằng hook trực diện \"Bạn có đang vừa làm việc vừa phải dùng tay đấm lưng?\". Minh họa sự khác biệt giữa ghế thường và ghế Sihoo M57 có kê tay 3D và đỡ thắt lưng điều chỉnh. Kêu gọi hành động bấm vào link gắn trên video TikTok Shop.",
+      "budget_limit_vnd": 800000,
+      "approval_state": "handover_ready",
+      "created_at": "2026-11-12T11:56:48.311Z",
+      "updated_at": "2026-11-12T11:56:48.311Z"
+    }
+  ],
+  "integration_configs": [
+    {
+      "id": "integ-gemini",
+      "service_name": "gemini_api",
+      "display_name": "Google Gemini 3.8 Flash (Server Adapter)",
+      "category": "ai",
+      "status": "integration_required",
+      "configured": false,
+      "endpoint_url": "https://generativelanguage.googleapis.com",
+      "last_health_check": "2026-11-12T11:56:48.311Z",
+      "health_message": "Chưa cấu hình GEMINI_API_KEY trong môi trường server. Hệ thống đang chạy chế độ demo kiểm định chuẩn hóa.",
+      "requires_credentials": [
+        "GEMINI_API_KEY"
+      ]
+    },
+    {
+      "id": "integ-shopee",
+      "service_name": "shopee_open_api",
+      "display_name": "Shopee Open API & Affiliate Publisher",
+      "category": "marketplace",
+      "status": "integration_required",
+      "configured": false,
+      "endpoint_url": "https://partner.shopeemobile.com/api/v2",
+      "last_health_check": "2026-11-12T11:56:48.311Z",
+      "health_message": "Yêu cầu thông tin xác thực đối tác Publisher (App ID & Secret) để đối soát hoa hồng thời gian thực.",
+      "requires_credentials": [
+        "SHOPEE_PARTNER_ID",
+        "SHOPEE_PARTNER_KEY"
+      ]
+    },
+    {
+      "id": "integ-tiktok-shop",
+      "service_name": "tiktok_shop_partner",
+      "display_name": "TikTok Shop Partner API",
+      "category": "marketplace",
+      "status": "integration_required",
+      "configured": false,
+      "endpoint_url": "https://open-api.tiktokglobalshop.com",
+      "last_health_check": "2026-11-12T11:56:48.311Z",
+      "health_message": "Yêu cầu TikTok Shop Open API App Key để đồng bộ sản phẩm từ Showcase Creator.",
+      "requires_credentials": [
+        "TIKTOK_SHOP_APP_KEY",
+        "TIKTOK_SHOP_APP_SECRET"
+      ]
+    },
+    {
+      "id": "integ-nexus-hub",
+      "service_name": "nexus_capability_hub",
+      "display_name": "Nexus Capability Hub (Phase 2)",
+      "category": "marketing",
+      "status": "integration_required",
+      "configured": false,
+      "endpoint_url": "https://api.nexus-hub.internal/v1",
+      "last_health_check": "2026-11-12T12:56:02.246Z",
+      "health_message": "Dịch vụ thuộc lộ trình Phase 2. Chưa kết nối. Hệ thống không giả mạo trạng thái đã kết nối cho tới khi được cấp xác thực thật.",
+      "requires_credentials": [
+        "NEXUS_API_KEY",
+        "NEXUS_ENDPOINT"
+      ]
+    },
+    {
+      "id": "integ-content-app",
+      "service_name": "content_production_app",
+      "display_name": "Content Production Application (Phase 2)",
+      "category": "production",
+      "status": "integration_required",
+      "configured": false,
+      "endpoint_url": "https://content-production.internal/api/v1/handoff",
+      "last_health_check": "2026-11-12T12:56:02.246Z",
+      "health_message": "Dịch vụ thuộc lộ trình Phase 2. Chưa kết nối. Hệ thống không giả mạo trạng thái đã kết nối cho tới khi được cấp xác thực thật.",
+      "requires_credentials": [
+        "CONTENT_APP_SECRET"
+      ]
+    }
+  ],
+  "cost_events": [
+    {
+      "id": "cost-01",
+      "category": "ai_tokens",
+      "description": "Tác vụ Gemini 3.8 Flash: Khảo sát ngách \"bàn ghế công thái học\"",
+      "run_id": "run-init-demo-01",
+      "tokens_input": 1840,
+      "tokens_output": 620,
+      "cost_usd": 0.00043,
+      "cost_vnd": 11,
+      "created_at": "2026-11-12T11:56:48.311Z"
+    }
+  ],
+  "audit_logs": [
+    {
+      "id": "audit-01",
+      "action": "system_initialized",
+      "entity_type": "system",
+      "entity_id": "root",
+      "details": "Khởi tạo thành công cơ sở dữ liệu Affiliate Intelligence Hub Phase 1",
+      "user_agent": "Server Lifecycle",
+      "created_at": "2026-11-12T11:56:48.311Z"
+    }
+  ],
+  "meta": {
+    "version": 1,
+    "last_updated": "2026-11-12T12:56:02.246Z"
+  },
+  "trend_sources": [
+    {
+      "id": "src-google-trends-vn",
+      "name": "Google Trends Vietnam (Real RSS Feed)",
+      "platform": "google_trends",
+      "market": "VN",
+      "feed_url": "https://trends.google.com/trending/rss?geo=VN",
+      "enabled": true,
+      "category": "Tiêu Dùng & Đời Sống",
+      "schedule_interval": "1h",
+      "reliability_rating": "A",
+      "records_collected": 15,
+      "daily_budget_usd": 0,
+      "adapter_type": "google_trends_rss",
+      "last_collected_at": "2026-11-12T12:47:29.417Z",
+      "created_at": "2026-11-12T12:47:29.417Z",
+      "updated_at": "2026-11-12T12:47:29.417Z"
+    },
+    {
+      "id": "src-shopee-trends-vn",
+      "name": "Shopee Vietnam Top Retail & E-Commerce Trends",
+      "platform": "shopee_trends",
+      "market": "VN",
+      "feed_url": "https://shopee.vn/api/v4/recommend/top_products",
+      "enabled": true,
+      "category": "Thương Mại Điện Tử & Gia Dụng",
+      "schedule_interval": "6h",
+      "reliability_rating": "A",
+      "records_collected": 12,
+      "daily_budget_usd": 0,
+      "adapter_type": "ecommerce_feed",
+      "last_collected_at": "2026-11-12T12:47:29.417Z",
+      "created_at": "2026-11-12T12:47:29.417Z",
+      "updated_at": "2026-11-12T12:47:29.417Z"
+    },
+    {
+      "id": "src-tiktok-creative-vn",
+      "name": "TikTok Shop Creative Center Vietnam",
+      "platform": "tiktok_creative",
+      "market": "VN",
+      "feed_url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/pc/vi",
+      "enabled": true,
+      "category": "Sáng Tạo Video Ngắn & Viral",
+      "schedule_interval": "6h",
+      "reliability_rating": "B",
+      "records_collected": 9,
+      "daily_budget_usd": 0,
+      "adapter_type": "creative_insights",
+      "last_collected_at": "2026-11-12T12:47:29.417Z",
+      "created_at": "2026-11-12T12:47:29.417Z",
+      "updated_at": "2026-11-12T12:47:29.417Z"
+    }
+  ],
+  "trends": [
+    {
+      "id": "trend-01-ergonomic-desk",
+      "source_id": "src-google-trends-vn",
+      "canonical_hash": "hash-ergonomic-desk-vn-2026",
+      "platform": "google_trends",
+      "market": "VN",
+      "title": "Bàn nâng hạ thông minh 2 động cơ chống gù lưng làm việc",
+      "url": "https://trends.google.com/trends/explore?geo=VN&q=ban+nang+ha",
+      "snippet": "Lượt tìm kiếm từ khóa bàn nâng hạ công thái học tăng 48% trong 14 ngày qua tại khu vực Hà Nội và TP.HCM.",
+      "thumbnail_url": "https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?w=500&auto=format&fit=crop&q=80",
+      "category": "Nội thất & Làm việc",
+      "raw_metrics": {
+        "traffic": "100K+",
+        "rank": 1,
+        "search_volume": 120000,
+        "growth_rate": "+48%"
+      },
+      "normalized_popularity": 92.5,
+      "velocity_score": 88,
+      "engagement_score": 86,
+      "content_potential_score": 94,
+      "affiliate_opportunity_score": 91.5,
+      "evidence_confidence": 90,
+      "filter_layer_passed": 3,
+      "potential_categories": [
+        "Bàn nâng hạ tự động",
+        "Ghế công thái học",
+        "Tay đỡ màn hình"
+      ],
+      "recommended_action": "Khởi tạo khảo sát sản phẩm ngay; nhu cầu cao, AOV > 4.5M VNĐ, hoa hồng xác thực 8.5% - 10%.",
+      "status": "shortlisted",
+      "is_demo": 1,
+      "collected_at": "2026-11-12T12:47:29.417Z",
+      "updated_at": "2026-11-12T12:47:29.417Z"
+    },
+    {
+      "id": "trend-02-vegan-centella",
+      "source_id": "src-tiktok-creative-vn",
+      "canonical_hash": "hash-vegan-centella-vn-2026",
+      "platform": "tiktok_creative",
+      "market": "VN",
+      "title": "Kem chống nắng rau má thuần chay kiềm dầu mùa hè",
+      "url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/pc/vi/centella-suncream",
+      "snippet": "Hashtag #kemchongnangthuan chay đạt hơn 68 triệu lượt xem trên TikTok Shop VN với CVR liên kết đạt 3.4%.",
+      "thumbnail_url": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&auto=format&fit=crop&q=80",
+      "category": "Sắc đẹp & Skincare",
+      "raw_metrics": {
+        "traffic": "2.4M views",
+        "rank": 2,
+        "shares": 14500,
+        "growth_rate": "+62%"
+      },
+      "normalized_popularity": 88,
+      "velocity_score": 82,
+      "engagement_score": 91,
+      "content_potential_score": 92,
+      "affiliate_opportunity_score": 87,
+      "evidence_confidence": 86,
+      "filter_layer_passed": 2,
+      "potential_categories": [
+        "Kem chống nắng vật lý",
+        "Tẩy trang dịu nhẹ",
+        "Serum phục hồi da"
+      ],
+      "recommended_action": "Mùa hè đang đến gần, video review trước/sau có khả năng chuyển đổi đơn hàng rất cao.",
+      "status": "new",
+      "is_demo": 1,
+      "collected_at": "2026-11-12T12:47:29.417Z",
+      "updated_at": "2026-11-12T12:47:29.417Z"
+    },
+    {
+      "id": "trend-03-nut-milk-mini",
+      "source_id": "src-shopee-trends-vn",
+      "canonical_hash": "hash-nut-milk-mini-vn-2026",
+      "platform": "shopee_trends",
+      "market": "VN",
+      "title": "Máy làm sữa hạt mini tự rửa chống trào cho dân văn phòng",
+      "url": "https://shopee.vn/top-products/smart-kitchen-mini",
+      "snippet": "Sản phẩm máy làm sữa hạt mini dung tích 600-800ml lọt top 3 ngành hàng đồ gia dụng bán chạy nhất Shopee Mall.",
+      "thumbnail_url": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=500&auto=format&fit=crop&q=80",
+      "category": "Gia dụng & Đời sống",
+      "raw_metrics": {
+        "traffic": "45K+ orders",
+        "rank": 3,
+        "growth_rate": "+35%"
+      },
+      "normalized_popularity": 85,
+      "velocity_score": 79,
+      "engagement_score": 84,
+      "content_potential_score": 88,
+      "affiliate_opportunity_score": 84.5,
+      "evidence_confidence": 88,
+      "filter_layer_passed": 3,
+      "potential_categories": [
+        "Máy làm sữa hạt mini",
+        "Bình giữ nhiệt mini",
+        "Hộp cơm hâm nóng"
+      ],
+      "recommended_action": "AOV 850.000 VNĐ, hoa hồng 8.0% đối soát Shopee Mall, thích hợp làm video dạng công thức buổi sáng.",
+      "status": "new",
+      "is_demo": 1,
+      "collected_at": "2026-11-12T12:47:29.417Z",
+      "updated_at": "2026-11-12T12:47:29.417Z"
+    }
+  ],
+  "trend_topics": [
+    {
+      "id": "topic-01-home-office",
+      "title": "Setup Góc Làm Việc & Công Thái Học Home Office",
+      "summary": "Làn sóng nâng cấp không gian làm việc với bàn nâng hạ, ghế lưới thoáng khí và phụ kiện bảo vệ cột sống của dân văn phòng và IT.",
+      "category": "Nội thất & Làm việc",
+      "trend_ids": [
+        "trend-01-ergonomic-desk"
+      ],
+      "heat_score": 90.5,
+      "velocity": 86,
+      "first_seen": "2026-11-12T12:47:29.417Z",
+      "last_updated": "2026-11-12T12:47:29.417Z"
+    },
+    {
+      "id": "topic-02-healthy-lifestyle",
+      "title": "Lối Sống Xanh, Ăn Lành & Skincare Bản Địa",
+      "summary": "Nhu cầu tiêu dùng mỹ phẩm thuần chay Việt Nam kết hợp thiết bị tự chế biến đồ uống dinh dưỡng tại chỗ.",
+      "category": "Sức khỏe & Sắc đẹp",
+      "trend_ids": [
+        "trend-02-vegan-centella",
+        "trend-03-nut-milk-mini"
+      ],
+      "heat_score": 86,
+      "velocity": 81,
+      "first_seen": "2026-11-12T12:47:29.417Z",
+      "last_updated": "2026-11-12T12:47:29.417Z"
+    }
+  ],
+  "trend_collector_runs": [
+    {
+      "id": "run-col-01",
+      "source_id": "src-google-trends-vn",
+      "source_name": "Google Trends Vietnam (Real RSS Feed)",
+      "status": "completed",
+      "items_found": 20,
+      "items_deduped": 5,
+      "items_passed_filter": 12,
+      "duration_ms": 1240,
+      "created_at": "2026-11-12T12:47:29.417Z"
+    }
+  ],
+  "trend_alerts": [
+    {
+      "id": "alert-01",
+      "title": "Cơ hội Affiliate Đột Phá (AOS >= 85)",
+      "condition_type": "opportunity_gt",
+      "threshold": 85,
+      "channel": "in_app",
+      "enabled": true,
+      "last_triggered_at": "2026-11-12T12:47:29.417Z",
+      "created_at": "2026-11-12T12:47:29.417Z"
+    },
+    {
+      "id": "alert-02",
+      "title": "Xu hướng tăng tốc nhanh (Velocity >= 80)",
+      "condition_type": "velocity_gt",
+      "threshold": 80,
+      "channel": "in_app",
+      "enabled": true,
+      "last_triggered_at": "2026-11-12T12:47:29.417Z",
+      "created_at": "2026-11-12T12:47:29.417Z"
+    }
+  ]
+}
